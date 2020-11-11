@@ -1,5 +1,7 @@
-Plugins:
+#Plugins Specifics
 
 * [ID](https://github.com/Anyline/anyline-ocr-examples-windows-uwp/wiki/_ID)
-* B
-* C
+* TBA
+* TBA
+* TBA
+* TBA
