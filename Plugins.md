@@ -93,10 +93,16 @@ The basic integration example of the code-behind is covered in the following sni
 ```c#
 public sealed partial class ScanPage : Page, IScanResultListener<OcrScanResult>
 {
+	public ScanPage()
+	{
+		// this should be called once in the whole application before using Anyline - preferrably in the main page.
+		AnylineSDK.Init("MY_LICENSE_KEY");
+	}
+
 	protected override void OnNavigatedTo(NavigationEventArgs args)
 	{
 		base.OnNavigatedTo(args);
-
+		
 		// depending on the config, it creates a ScanViewPlugin of a certain type
 		// this config for example creates an OcrScanViewPlugin
 		AnylineScanView.Init("Assets/mro_config_usnr.json");
