@@ -1,3 +1,7 @@
+# Getting a License Key
+
+Before you get started with your Anyline integration, you need a license key. You can register an account and request a test license [here](https://customer.anyline.com/license) or write a mail to support@anyline.com.
+
 # License API migration from previous Anyline versions
 
 Starting with Anyline 26, we changed our point of initialization for the Anyline license in order to streamline our initialization process.
