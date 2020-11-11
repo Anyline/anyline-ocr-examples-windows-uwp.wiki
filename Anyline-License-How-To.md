@@ -1,4 +1,4 @@
-# License API Migration to Anyline 26 and beyond
+# License API migration from previous Anyline versions
 
 Starting with Anyline 26, we changed our point of initialization for the Anyline license in order to streamline our initialization process.
 
