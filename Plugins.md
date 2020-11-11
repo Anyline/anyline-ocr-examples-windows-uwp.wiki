@@ -131,7 +131,7 @@ ScanView / ScanViewPlugin / ScanPlugin
 
 One ``ScanViewPlugin`` holds one ``ScanPlugin`` that does the actual scanning procedure. For example, a ``MeterScanViewPlugin`` holds a ``MeterScanPlugin``. 
 
-The ScanViewPlugin is the component that connects the scanning component (ScanPlugin) with the visual component (ScanView). The common base for all ScanViewPlugins is ``Anyline.SDK.ViewPlugins.AbstractBaseScanViewPlugin``. The common base for all ScanPlugins is ``AbstractScanPlugin``.
+The ScanViewPlugin is the component that connects the scanning component (ScanPlugin) with the visual component (ScanView). The common base for all ScanViewPlugins is ``Anyline.SDK.ViewPlugins.ViewPluginBase``. The common base for all ScanPlugins is ``ScanPlugin``.
 
 Every type of ``ScanPlugin`` calls back to a ``IScanResultListener`` of a matching ``ScanResult`` type. For example, a ``MeterScanPlugin`` delivers a ``MeterScanResult`` as the result of a scan, therefore the listener must be of type ``IScanResultListener<MeterScanResult>``.
 
