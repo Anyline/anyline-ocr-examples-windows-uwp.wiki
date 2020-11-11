@@ -1,1 +1,3 @@
-Welcome to the anyline-ocr-examples-windows-uwp wiki!
+Welcome to the Anyline UWP documentation!
+
+This page will be filled with content in time.
