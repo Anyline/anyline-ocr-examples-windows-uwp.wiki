@@ -1,9 +1,3 @@
-Anyline UWP documentation
-+++++++++++++++++++++++++
-
-This page 
-
-
 Anyline API Migration from version 25 to 26
 ===========================================
 
